@@ -31,7 +31,7 @@ export const CAD_MODELS: CadModel[] = [
     revision: 'Revision B',
     file: 'models/csa-001.glb',
     sourceFile: 'CSA-001_B.step',
-    thumbnail: 'images/csa-001_thumb.png',
+    thumbnail: 'images/csa-001_card.jpg',
     designedIn: 'FreeCAD',
     shortDescription:
       'A complete elevator actuation chain around a local tail structure: an Actuonix L12 linear actuator drives the elevator through a control horn and link pins, on a pedestal-mounted hinge shaft in plain bearings, with a stop bracket limiting surface travel.',
@@ -81,7 +81,7 @@ export const CAD_MODELS: CadModel[] = [
     revision: 'Installed assembly',
     file: 'models/epn-24.glb',
     sourceFile: 'EPN24_INSTALLED_ASSEMBLY_PCURVE_REPAIRED.step',
-    thumbnail: 'images/epn-24_thumb.png',
+    thumbnail: 'images/epn-24_card.jpg',
     designedIn: 'FreeCAD',
     shortDescription:
       'An installed electric propulsion nacelle: an AT4120 KV500 motor on a front carrier with integral pylon and rail structure, an AT115A ESC on its tray, and a three-piece cowling with a removable nose. Phase wiring routes through tilted saddles and recessed guides, with upper-vent guides ducting cooling air.',
@@ -135,7 +135,7 @@ export const CAD_MODELS: CadModel[] = [
     revision: 'Final \u00b7 Deployed R01',
     file: 'models/lgr-r01.glb',
     sourceFile: 'LGR_final_deployed_R01.step',
-    thumbnail: 'images/lgr-r01_thumb.png',
+    thumbnail: 'images/lgr-r01_card.jpg',
     designedIn: 'FreeCAD',
     shortDescription:
       'A landing-gear retraction mechanism in the deployed, gear-down position: strut geometry with attachment fittings and pivots, a link train and retraction actuator, down-lock features, and the wheel-bay boundary the gear retracts into.',
@@ -181,7 +181,7 @@ export const CAD_MODELS: CadModel[] = [
     revision: 'R01',
     file: 'models/tra-001.glb',
     sourceFile: 'TRA-001_R01_Assembly36.step',
-    thumbnail: 'images/tra-001_thumb.png',
+    thumbnail: 'images/tra-001_card.jpg',
     designedIn: 'Open CASCADE',
     shortDescription:
       'A turbomachinery rotor and bearing-support module: an impeller on a keyed shaft, carried by a pair of 6204 bearings in a support cartridge with spacers, retainers and lock hardware, inside a casing with an inlet cover.',
@@ -231,7 +231,7 @@ export const CAD_MODELS: CadModel[] = [
     revision: 'States 0\u00b0\u201390\u00b0',
     file: 'models/p02-state-00.glb',
     sourceFile: 'Assembly_P02_state_00\u201390.step (7 files)',
-    thumbnail: 'images/p02-sdm_thumb.png',
+    thumbnail: 'images/p02-sdm_card.jpg',
     designedIn: 'FreeCAD',
     states: [
       { label: '0\u00b0', file: 'models/p02-state-00.glb' },
@@ -291,7 +291,7 @@ export const CAD_MODELS: CadModel[] = [
     revision: 'Complete \u00b7 R01',
     file: 'models/smpcl-r01.glb',
     sourceFile: 'SMPCL_Complete_Assembly_R01_0_awtb.step',
-    thumbnail: 'images/smpcl-r01_thumb.png',
+    thumbnail: 'images/smpcl-r01_card.jpg',
     designedIn: 'FreeCAD',
     shortDescription:
       'A spacecraft mechanically pumped cooling loop on its mounting frame: equipment cold plates and a fixed radiator on uprights, a circulation-pump module with supply and return manifolds, an accumulator for fluid expansion, control and isolation valves, temperature and pressure sensing, and the full tubing set.',
